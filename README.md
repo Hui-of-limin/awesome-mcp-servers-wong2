@@ -350,6 +350,7 @@ A growing set of community-developed and maintained servers demonstrates various
 - **[DifyWorkflow](https://github.com/gotoolkits/mcp-difyworkflow-server)** - Tools to the query and execute of Dify workflows
 - **[Django REST Framework MCP](https://github.com/zacharypodbela/djangorestframework-mcp)** - Expose Django REST Framework APIs as MCP tools for LLMs and agentic applications
 - **[Docker](https://github.com/QuantGeekDev/docker-mcp)** - Run and manage docker containers, docker compose, and logs
+- **[Apache DolphinScheduler](https://github.com/iflytek/dolphin-mcp-pilot)** - Operate [Apache DolphinScheduler](https://dolphinscheduler.apache.org) from AI agents. 58 tools covering DAG/SQL workflow creation, schedule lifecycle, workflow instance control, task-level intervention (force-success/skip), ordered data backfills, resource file management and workflow version rollback.
 - **[Dolt](https://github.com/dolthub/dolt-mcp)** - The official MCP server for version-controlled Dolt databases.
 - **[DynamoDB-Toolbox](https://www.dynamodbtoolbox.com/docs/databases/actions/mcp-toolkit)** - Leverages your Schemas and Access Patterns to interact with your [DynamoDB](https://aws.amazon.com/dynamodb) Database using natural language.
 - **[elisp-dev-mcp](https://github.com/laurynas-biveinis/elisp-dev-mcp)** - elisp (Emacs Lisp) development support tools, running in Emacs.
